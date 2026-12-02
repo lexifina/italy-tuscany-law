@@ -1,0 +1,21 @@
+{
+ "corpus": "it/tuscany/acts",
+ "path": "italy/tuscany/acts",
+ "acts": 1332,
+ "future_branch": "futuro",
+ "publisher": "Consiglio regionale della Toscana, Raccolta normativa della Regione Toscana",
+ "name": "Tuscany",
+ "code": "IT-52",
+ "language": "it",
+ "coverage": "1332 acts, 1471 dated versions from 2026-10-30 to 2026-10-30",
+ "history": "in-force",
+ "history_from": "2026-10-30",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Consiglio regionale della Toscana, Raccolta normativa della Regione Toscana.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(icolo|\\.) ?{n}([^0-9]|$)"
+ }
+}
